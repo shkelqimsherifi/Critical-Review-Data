@@ -1,0 +1,7 @@
+,Mean,SD
+Complete,True,True
+MCAR masked,True,True
+MCAR mean imputed,True,True
+MAR masked,True,True
+MAR mean imputed,True,True
+MAR MissForest,True,True
